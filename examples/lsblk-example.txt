@@ -1,0 +1,6 @@
+NAME        FSTYPE LABEL         UUID                                 MOUNTPOINT
+sda
+└─sda1      ext4   games_internal 6b61337f-24d6-4ca4-a44a-424dcf794acc /media/user/games_internal
+sdb
+├─sdb1      vfat                 4446-DC09                            /boot/efi
+└─sdb2      crypto_LUKS          d986acd8-cc5f-48a6-8439-19c70ac9ac4e

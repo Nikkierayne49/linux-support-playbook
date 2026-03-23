@@ -1,0 +1,4 @@
+SMART overall-health self-assessment test result: PASSED
+Reallocated_Sector_Ct = 0
+Current_Pending_Sector = 0
+Offline_Uncorrectable = 0
